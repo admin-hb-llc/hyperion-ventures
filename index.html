@@ -267,110 +267,38 @@
     <!-- ============================= CONTACT ============================= -->
     <section id="contact" class="scroll-mt-24 border-t border-white/5 bg-ink-800">
       <div class="mx-auto max-w-7xl px-6 py-24 sm:px-8 sm:py-32 lg:px-12 3xl:max-w-8xl">
-        <div class="grid grid-cols-1 gap-16 lg:grid-cols-12 lg:gap-20">
+        <div class="max-w-3xl">
 
-          <div class="lg:col-span-5">
-            <p class="text-xs font-medium tracking-label text-gold">GET IN TOUCH</p>
-            <h2 class="mt-6 text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl sm:leading-tight lg:text-5xl lg:leading-tight">
-              Tell us what you are building.
-            </h2>
-            <p class="mt-6 max-w-md text-base font-light leading-relaxed text-slate-400">
-              Every inquiry is read by a partner, not filtered by an associate. If there is a
-              fit, we will tell you — and if there is not, we will tell you that too.
-            </p>
-            <dl class="mt-10 space-y-6 border-t border-white/10 pt-10">
-              <div>
-                <dt class="text-xs font-medium tracking-label text-slate-400">EMAIL</dt>
-                <dd class="mt-2">
-                  <a href="mailto:partners@hyperionventures.llc"
-                     class="text-base text-white transition-colors duration-300 hover:text-gold">
-                    partners@hyperionventures.llc
-                  </a>
-                </dd>
-              </div>
-              <div>
-                <dt class="text-xs font-medium tracking-label text-slate-400">OFFICE</dt>
-                <dd class="mt-2 text-base font-light text-slate-400">Sunnyvale, California</dd>
-              </div>
-            </dl>
-          </div>
+          <p class="text-xs font-medium tracking-label text-gold">GET IN TOUCH</p>
+          <h2 class="mt-6 text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl sm:leading-tight lg:text-5xl lg:leading-tight">
+            Tell us what you are building.
+          </h2>
 
-          <div class="lg:col-span-7">
-            <!--
-              ============================================================
-              FORMCARRY ENDPOINT — replace YOUR_FORM_ID below with the ID
-              from your Formcarry dashboard. That is the only edit needed.
+          <p class="mt-8 max-w-2xl text-lg font-light leading-relaxed text-slate-400">
+            No form, no portal. Write to us directly — a few lines about who you are, what you
+            are building, and where you are today is enough to begin. Every note is read by a
+            partner, not filtered by an associate. If there is a fit, we will tell you; if there
+            is not, we will tell you that too.
+          </p>
 
-                https://formcarry.com/s/YOUR_FORM_ID
+          <a href="mailto:partners@hyperionventures.llc?subject=Introduction"
+             class="mt-12 inline-flex items-baseline gap-3 border-b border-gold/40 pb-4 pt-1 text-xl font-light tracking-tight text-white transition-colors duration-300 hover:border-gold hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-4 focus-visible:ring-offset-ink-800 sm:text-3xl">
+            partners@hyperionventures.llc
+            <span aria-hidden="true" class="text-base text-gold sm:text-xl">&#8599;</span>
+          </a>
 
-              After submitting, Formcarry redirects to its own thank-you
-              page. To land somewhere of our own instead, add:
-                <input type="hidden" name="_next" value="https://hyperionventures.llc/thanks.html">
-              A thank-you URL saved in the Formcarry dashboard overrides
-              _next, so leave that dashboard field empty to use it.
-              ============================================================
-            -->
-            <form action="https://formcarry.com/s/YOUR_FORM_ID"
-                  method="POST"
-                  enctype="multipart/form-data"
-                  class="rounded-sm border border-white/10 bg-ink p-6 sm:p-10">
-
-              <!-- Honeypot: Formcarry flags a filled _gotcha as spam. Their spam
-                   scoring also expects the field named "email" below. -->
-              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
-
-              <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
-
-                <div>
-                  <label for="name" class="block text-xs font-medium tracking-label text-slate-400">
-                    NAME
-                  </label>
-                  <input type="text" id="name" name="name" required autocomplete="name"
-                         class="mt-3 block w-full rounded-sm border border-white/10 bg-ink-700 px-4 py-3 text-base text-white placeholder-slate-500 transition-colors duration-300 hover:border-white/20 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold"
-                         placeholder="Jane Okafor">
-                </div>
-
-                <div>
-                  <label for="email" class="block text-xs font-medium tracking-label text-slate-400">
-                    EMAIL
-                  </label>
-                  <input type="email" id="email" name="email" required autocomplete="email"
-                         class="mt-3 block w-full rounded-sm border border-white/10 bg-ink-700 px-4 py-3 text-base text-white placeholder-slate-500 transition-colors duration-300 hover:border-white/20 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold"
-                         placeholder="jane@company.com">
-                </div>
-
-                <div class="sm:col-span-2">
-                  <label for="organization" class="block text-xs font-medium tracking-label text-slate-400">
-                    ORGANIZATION
-                  </label>
-                  <input type="text" id="organization" name="organization" autocomplete="organization"
-                         class="mt-3 block w-full rounded-sm border border-white/10 bg-ink-700 px-4 py-3 text-base text-white placeholder-slate-500 transition-colors duration-300 hover:border-white/20 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold"
-                         placeholder="Company or fund">
-                </div>
-
-                <div class="sm:col-span-2">
-                  <label for="message" class="block text-xs font-medium tracking-label text-slate-400">
-                    MESSAGE
-                  </label>
-                  <textarea id="message" name="message" rows="6" required
-                            class="mt-3 block w-full resize-y rounded-sm border border-white/10 bg-ink-700 px-4 py-3 text-base leading-relaxed text-white placeholder-slate-500 transition-colors duration-300 hover:border-white/20 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold"
-                            placeholder="What are you building, and what stage are you at?"></textarea>
-                </div>
-
-              </div>
-
-              <div class="mt-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-                <p class="text-xs font-light leading-relaxed text-slate-400 sm:max-w-xs">
-                  Submissions are held in confidence and are never shared outside the firm.
-                </p>
-                <button type="submit"
-                        class="inline-flex w-full items-center justify-center rounded-sm bg-gold px-8 py-4 text-xs font-semibold tracking-label text-ink transition-colors duration-300 hover:bg-gold-soft focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ink sm:w-auto">
-                  SEND INQUIRY
-                </button>
-              </div>
-
-            </form>
-          </div>
+          <dl class="mt-16 grid grid-cols-1 gap-8 border-t border-white/10 pt-10 sm:grid-cols-2">
+            <div>
+              <dt class="text-xs font-medium tracking-label text-slate-400">OFFICE</dt>
+              <dd class="mt-3 text-base font-light text-slate-400">Sunnyvale, California</dd>
+            </div>
+            <div>
+              <dt class="text-xs font-medium tracking-label text-slate-400">CONFIDENTIALITY</dt>
+              <dd class="mt-3 text-base font-light text-slate-400">
+                Anything you send is held in confidence.
+              </dd>
+            </div>
+          </dl>
 
         </div>
       </div>
