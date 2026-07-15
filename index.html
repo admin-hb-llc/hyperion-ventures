@@ -298,20 +298,25 @@
           <div class="lg:col-span-7">
             <!--
               ============================================================
-              FORM ENDPOINT — drop your provider's URL into `action` below.
-                Formspree : https://formspree.io/f/YOUR_FORM_ID
-                Formspark : https://submit-form.com/YOUR_FORM_ID
-              Both accept a plain POST; no other change is required.
+              FORMCARRY ENDPOINT — replace YOUR_FORM_ID below with the ID
+              from your Formcarry dashboard. That is the only edit needed.
+
+                https://formcarry.com/s/YOUR_FORM_ID
+
+              After submitting, Formcarry redirects to its own thank-you
+              page. To land somewhere of our own instead, add:
+                <input type="hidden" name="_next" value="https://hyperionventures.llc/thanks.html">
+              A thank-you URL saved in the Formcarry dashboard overrides
+              _next, so leave that dashboard field empty to use it.
               ============================================================
             -->
-            <form action="https://formspree.io/f/YOUR_FORM_ID"
+            <form action="https://formcarry.com/s/YOUR_FORM_ID"
                   method="POST"
+                  enctype="multipart/form-data"
                   class="rounded-sm border border-white/10 bg-ink p-6 sm:p-10">
 
-              <!-- Formspree: sets the notification subject line. Remove for Formspark. -->
-              <input type="hidden" name="_subject" value="New inquiry — hyperionventures.llc">
-
-              <!-- Spam honeypot: hidden from humans, filled by bots, discarded by the provider. -->
+              <!-- Honeypot: Formcarry flags a filled _gotcha as spam. Their spam
+                   scoring also expects the field named "email" below. -->
               <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
 
               <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
