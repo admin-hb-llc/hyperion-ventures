@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hyperion Ventures — Enduring capital for defining companies</title>
+  <meta name="description" content="Hyperion Ventures is a concentrated, sector-agnostic firm backing exceptional founders at pre-seed and seed. Silicon Valley.">
+  <meta name="theme-color" content="#0B0F19">
+  <link rel="canonical" href="https://hyperionventures.llc/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hyperion Ventures">
+  <meta property="og:description" content="Enduring capital for defining companies.">
+  <meta property="og:url" content="https://hyperionventures.llc/">
+
+  <!-- Favicon: inline SVG monogram, no extra file needed -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%230B0F19'/><text x='50' y='68' font-family='Helvetica,Arial,sans-serif' font-size='54' font-weight='600' fill='%23D4AF37' text-anchor='middle'>H</text></svg>">
+
+  <!-- Inter, with a system-font fallback stack -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS — official Play CDN (no build step) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: {
+              DEFAULT: '#0B0F19',
+              900: '#0B0F19',
+              800: '#10141F',
+              700: '#161B28',
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              muted: '#B08D2E',
+              soft: '#E8CF7A',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', '-apple-system', 'BlinkMacSystemFont',
+                   'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+          },
+          letterSpacing: {
+            brand: '0.28em',
+            label: '0.18em',
+          },
+          lineHeight: {
+            hero: '1.08',
+          },
+          maxWidth: {
+            '8xl': '96rem',
+          },
+          screens: {
+            '3xl': '1920px',
+          },
+        },
+      },
+    }
+  </script>
+
+  <style type="text/tailwindcss">
+    @layer base {
+      /* Ambient glow behind the hero — radial gradients have no stock utility */
+      .hero-glow {
+        background-image:
+          radial-gradient(60rem 32rem at 50% -10%, rgba(212, 175, 55, 0.10), transparent 70%),
+          radial-gradient(40rem 24rem at 85% 10%, rgba(212, 175, 55, 0.05), transparent 70%);
+      }
+      /* Honour the user's motion preference over scroll-smooth */
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+      ::selection {
+        background-color: rgba(212, 175, 55, 0.25);
+        color: #ffffff;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-ink font-sans text-slate-300 antialiased">
+
+  <a href="#main"
+     class="sr-only focus:not-sr-only focus:absolute focus:left-6 focus:top-6 focus:z-50 focus:rounded-sm focus:bg-gold focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-ink">
+    Skip to content
+  </a>
+
+  <!-- ============================ NAVIGATION ============================ -->
+  <header class="sticky top-0 z-40 border-b border-white/5 bg-ink/80 backdrop-blur-md">
+    <nav class="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 sm:px-8 lg:px-12 3xl:max-w-8xl">
+      <a href="#main"
+         class="text-xs font-semibold tracking-brand text-white transition-colors duration-300 hover:text-gold sm:text-sm">
+        HYPERION VENTURES
+      </a>
+      <a href="#contact"
+         class="rounded-sm border border-white/15 px-5 py-2.5 text-xs font-medium tracking-label text-white transition-colors duration-300 hover:border-gold hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ink sm:px-6">
+        CONTACT
+      </a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero-glow relative overflow-hidden">
+      <div class="mx-auto max-w-7xl px-6 py-28 sm:px-8 sm:py-36 lg:px-12 lg:py-44 3xl:max-w-8xl">
+        <div class="max-w-4xl">
+
+          <p class="flex items-center gap-4 text-xs font-medium tracking-label text-gold">
+            <span class="h-px w-10 bg-gold/50"></span>
+            EST. 2026 &nbsp;·&nbsp; SILICON VALLEY
+          </p>
+
+          <h1 class="mt-10 text-4xl font-semibold leading-hero tracking-tight text-white sm:text-6xl sm:leading-hero lg:text-7xl lg:leading-hero">
+            Enduring capital for
+            <span class="block font-light italic text-gold">defining companies.</span>
+          </h1>
+
+          <p class="mt-10 max-w-2xl text-lg font-light leading-relaxed text-slate-400 sm:text-xl">
+            Hyperion Ventures backs exceptional founders at the earliest stage, before the
+            category is obvious. We are sector-agnostic by choice and concentrated by design —
+            a small number of convictions, held for a decade rather than a cycle.
+          </p>
+
+          <div class="mt-14 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
+            <a href="#approach"
+               class="inline-flex items-center justify-center rounded-sm bg-gold px-8 py-4 text-xs font-semibold tracking-label text-ink transition-colors duration-300 hover:bg-gold-soft focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ink">
+              HOW WE INVEST
+            </a>
+            <a href="#contact"
+               class="inline-flex items-center justify-center gap-2 rounded-sm border border-white/15 px-8 py-4 text-xs font-semibold tracking-label text-white transition-colors duration-300 hover:border-gold hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ink">
+              SHARE YOUR COMPANY
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ APPROACH ============================ -->
+    <section id="approach" class="scroll-mt-24 border-t border-white/5">
+      <div class="mx-auto max-w-7xl px-6 py-24 sm:px-8 sm:py-32 lg:px-12 3xl:max-w-8xl">
+
+        <div class="max-w-3xl">
+          <p class="text-xs font-medium tracking-label text-gold">APPROACH</p>
+          <h2 class="mt-6 text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl sm:leading-tight lg:text-5xl lg:leading-tight">
+            How we invest.
+          </h2>
+        </div>
+
+        <div class="mt-16 grid grid-cols-1 gap-px overflow-hidden rounded-sm border border-white/10 bg-white/10 md:grid-cols-3">
+
+          <article class="group bg-ink p-8 transition-colors duration-300 hover:bg-ink-800 sm:p-10 lg:p-12">
+            <p class="font-mono text-sm font-medium text-gold">01</p>
+            <h3 class="mt-6 text-xl font-semibold tracking-tight text-white sm:text-2xl">
+              Founders, Not Categories
+            </h3>
+            <p class="mt-5 text-base font-light leading-relaxed text-slate-400">
+              We are sector-agnostic by choice. We back operators with unusual clarity about a
+              problem they have lived, and we would rather be early to a person than late to a
+              category.
+            </p>
+          </article>
+
+          <article class="group bg-ink p-8 transition-colors duration-300 hover:bg-ink-800 sm:p-10 lg:p-12">
+            <p class="font-mono text-sm font-medium text-gold">02</p>
+            <h3 class="mt-6 text-xl font-semibold tracking-tight text-white sm:text-2xl">
+              Pre-Seed and Seed
+            </h3>
+            <p class="mt-5 text-base font-light leading-relaxed text-slate-400">
+              We invest at the earliest stage, often as the first institutional capital on the
+              cap table — when a company is still a conviction rather than a chart, and when
+              being right early actually matters.
+            </p>
+          </article>
+
+          <article class="group bg-ink p-8 transition-colors duration-300 hover:bg-ink-800 sm:p-10 lg:p-12">
+            <p class="font-mono text-sm font-medium text-gold">03</p>
+            <h3 class="mt-6 text-xl font-semibold tracking-tight text-white sm:text-2xl">
+              Concentrated by Design
+            </h3>
+            <p class="mt-5 text-base font-light leading-relaxed text-slate-400">
+              A small portfolio is the point, not a limitation. You work directly with the
+              partner who made the investment — no associate in between, no committee to
+              convince, no queue.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ PORTFOLIO ============================ -->
+    <section id="portfolio" class="scroll-mt-24 border-t border-white/5">
+      <div class="mx-auto max-w-7xl px-6 py-24 sm:px-8 sm:py-32 lg:px-12 3xl:max-w-8xl">
+
+        <div class="max-w-3xl">
+          <p class="text-xs font-medium tracking-label text-gold">PORTFOLIO</p>
+          <h2 class="mt-6 text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl sm:leading-tight lg:text-5xl lg:leading-tight">
+            Companies we have backed.
+          </h2>
+        </div>
+
+        <!--
+          Adding the next company: copy the <article> block below and change this
+          wrapper to `md:grid-cols-2` — the gap-px + bg-white/10 pattern draws the
+          hairline dividers between cells automatically. Inside each article, drop
+          the md:grid-cols-12 split so the cards stack vertically when side by side.
+        -->
+        <div class="mt-16 grid grid-cols-1 gap-px overflow-hidden rounded-sm border border-white/10 bg-white/10">
+
+          <article class="bg-ink p-8 sm:p-10 lg:p-12">
+            <div class="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-12">
+
+              <div class="md:col-span-4">
+                <!-- nestease wordmark, sourced from nestease.com. The icon's inner
+                     knockout is set to the card background so it reads as a cutout. -->
+                <svg viewBox="0 0 195 36" role="img" aria-label="nestease" fill="none"
+                     xmlns="http://www.w3.org/2000/svg" class="h-9 w-auto">
+                  <title>nestease</title>
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M17.536 0L7.51542 6.66648L0 11.6663H35.0719L26.0952 5.62485L17.536 0ZM35.0719 34.9993V11.6663H0V24.5829C0 30.3357 4.67329 34.9993 10.4381 34.9993H35.0719Z" fill="#03CF92"/>
+                  <path d="M10.8555 17.9609L15.6021 23.146L20.7002 28.3311H10.8555V17.9609Z" fill="#0B0F19"/>
+                  <path d="M24.212 25.37L19.4654 20.185L14.3672 15H24.212V25.37Z" fill="#0B0F19"/>
+                  <path d="M124.145 29.825C122.266 29.825 120.601 29.4251 119.148 28.6253C117.695 27.8254 116.555 26.7005 115.728 25.2508C114.902 23.801 114.488 22.1263 114.488 20.2266C114.488 18.3018 114.889 16.5896 115.69 15.0899C116.517 13.5901 117.644 12.4278 119.073 11.6029C120.525 10.753 122.229 10.3281 124.182 10.3281C126.011 10.3281 127.626 10.728 129.028 11.5279C130.431 12.3278 131.522 13.4276 132.298 14.8273C133.099 16.2022 133.5 17.7395 133.5 19.4391C133.5 19.7141 133.487 20.0016 133.463 20.3016C133.463 20.6015 133.45 20.914 133.425 21.2388H119.26C119.36 22.6887 119.862 23.826 120.763 24.6509C121.69 25.4758 122.804 25.8882 124.107 25.8882C125.084 25.8882 125.898 25.6757 126.549 25.2508C127.226 24.8008 127.727 24.226 128.052 23.526H132.936C132.586 24.7009 131.997 25.7757 131.171 26.7505C130.369 27.7004 129.367 28.4502 128.165 29.0002C126.988 29.5501 125.647 29.825 124.145 29.825ZM124.182 14.2275C123.005 14.2275 121.966 14.5649 121.064 15.2398C120.162 15.8897 119.586 16.8896 119.335 18.2394H128.616C128.541 17.0146 128.09 16.0397 127.263 15.3148C126.437 14.5899 125.409 14.2275 124.182 14.2275Z" fill="#03CF92"/>
+                  <path d="M142.098 29.825C140.494 29.825 139.18 29.5751 138.152 29.0752C137.126 28.5503 136.362 27.8629 135.861 27.013C135.36 26.1632 135.109 25.2258 135.109 24.201C135.109 22.4762 135.786 21.0765 137.138 20.0016C138.491 18.9268 140.52 18.3893 143.225 18.3893H147.959V17.9394C147.959 16.6646 147.596 15.7273 146.87 15.1273C146.143 14.5275 145.242 14.2275 144.164 14.2275C143.187 14.2275 142.336 14.4649 141.61 14.9399C140.883 15.3898 140.432 16.0647 140.256 16.9646H135.56C135.686 15.6148 136.136 14.4399 136.913 13.4401C137.715 12.4403 138.741 11.6778 139.994 11.1529C141.246 10.6031 142.649 10.3281 144.202 10.3281C146.857 10.3281 148.949 10.9905 150.476 12.3153C152.004 13.64 152.769 15.5148 152.769 17.9394V29.3751H148.673L148.222 26.3756C147.671 27.3755 146.894 28.2003 145.893 28.8502C144.916 29.5001 143.65 29.825 142.098 29.825ZM143.187 26.0756C144.565 26.0756 145.63 25.6257 146.381 24.7259C147.157 23.826 147.646 22.7137 147.847 21.3889H143.751C142.474 21.3889 141.559 21.6263 141.008 22.1013C140.457 22.5512 140.181 23.1136 140.181 23.7885C140.181 24.5134 140.457 25.0758 141.008 25.4758C141.559 25.8757 142.285 26.0756 143.187 26.0756Z" fill="#03CF92"/>
+                  <path d="M163.174 29.825C161.52 29.825 160.067 29.5626 158.815 29.0377C157.562 28.4878 156.561 27.7379 155.809 26.788C155.058 25.8382 154.607 24.7383 154.457 23.4886H159.304C159.454 24.2134 159.855 24.8384 160.506 25.3633C161.182 25.8632 162.046 26.1132 163.098 26.1132C164.15 26.1132 164.914 25.9007 165.39 25.4758C165.891 25.0508 166.141 24.5634 166.141 24.0135C166.141 23.2136 165.791 22.6761 165.089 22.4013C164.388 22.1013 163.411 21.8138 162.159 21.5388C161.357 21.3639 160.543 21.1514 159.717 20.9014C158.89 20.6515 158.126 20.339 157.425 19.9641C156.748 19.5642 156.197 19.0643 155.771 18.4643C155.346 17.8394 155.133 17.0771 155.133 16.1772C155.133 14.5275 155.784 13.1401 157.087 12.0154C158.415 10.8905 160.268 10.3281 162.647 10.3281C164.852 10.3281 166.605 10.8405 167.907 11.8653C169.235 12.8902 170.024 14.3024 170.274 16.1022H165.728C165.453 14.7274 164.414 14.04 162.61 14.04C161.708 14.04 161.007 14.215 160.506 14.5649C160.03 14.9149 159.792 15.3523 159.792 15.8772C159.792 16.4271 160.155 16.8646 160.881 17.1895C161.608 17.5145 162.572 17.8145 163.774 18.0893C165.077 18.3893 166.267 18.7268 167.344 19.1017C168.446 19.4517 169.323 19.9891 169.974 20.7139C170.625 21.4139 170.951 22.4262 170.951 23.751C170.975 24.9008 170.675 25.9382 170.049 26.863C169.423 27.7878 168.521 28.5128 167.344 29.0377C166.167 29.5626 164.776 29.825 163.174 29.825Z" fill="#03CF92"/>
+                  <path d="M182.395 29.825C180.516 29.825 178.85 29.4251 177.397 28.6253C175.944 27.8254 174.804 26.7005 173.978 25.2508C173.152 23.801 172.738 22.1263 172.738 20.2266C172.738 18.3018 173.139 16.5896 173.94 15.0899C174.767 13.5901 175.894 12.4278 177.322 11.6029C178.774 10.753 180.478 10.3281 182.432 10.3281C184.261 10.3281 185.876 10.728 187.278 11.5279C188.681 12.3278 189.772 13.4276 190.548 14.8273C191.349 16.2022 191.75 17.7395 191.75 19.4391C191.75 19.7141 191.737 20.0016 191.713 20.3016C191.713 20.6015 191.7 20.914 191.675 21.2388H177.51C177.61 22.6887 178.112 23.826 179.012 24.6509C179.94 25.4758 181.054 25.8882 182.357 25.8882C183.334 25.8882 184.148 25.6757 184.799 25.2508C185.476 24.8008 185.976 24.226 186.302 23.526H191.186C190.835 24.7009 190.247 25.7757 189.421 26.7505C188.619 27.7004 187.617 28.4502 186.415 29.0002C185.238 29.5501 183.897 29.825 182.395 29.825ZM182.432 14.2275C181.255 14.2275 180.216 14.5649 179.314 15.2398C178.412 15.8897 177.836 16.8896 177.585 18.2394H186.865C186.79 17.0146 186.34 16.0397 185.513 15.3148C184.686 14.5899 183.659 14.2275 182.432 14.2275Z" fill="#03CF92"/>
+                  <path d="M42.7852 29.3791V10.7819H47.0309L47.4066 13.9314C47.9827 12.8316 48.8093 11.9567 49.8864 11.3069C50.9885 10.6569 52.2784 10.332 53.7563 10.332C56.0608 10.332 57.8517 11.0569 59.1292 12.5066C60.4066 13.9565 61.0453 16.0811 61.0453 18.8807V29.3791H56.2361V19.3306C56.2361 17.7308 55.9104 16.506 55.2592 15.6561C54.6079 14.8063 53.5935 14.3814 52.2158 14.3814C50.8632 14.3814 49.7486 14.8563 48.8719 15.8062C48.0203 16.756 47.5944 18.0808 47.5944 19.7806V29.3791H42.7852Z" fill="white"/>
+                  <path d="M72.8202 29.8289C70.9415 29.8289 69.2759 29.4291 67.8231 28.6292C66.3703 27.8293 65.2306 26.7044 64.404 25.2547C63.5774 23.8049 63.1641 22.1302 63.1641 20.2305C63.1641 18.3057 63.5649 16.5935 64.3664 15.0938C65.193 13.594 66.3201 12.4317 67.7479 11.6068C69.2007 10.7569 70.904 10.332 72.8577 10.332C74.6863 10.332 76.3019 10.7319 77.7046 11.5318C79.1073 12.3317 80.1969 13.4315 80.9734 14.8313C81.775 16.2061 82.1757 17.7434 82.1757 19.443C82.1757 19.718 82.1632 20.0055 82.1381 20.3055C82.1381 20.6054 82.1256 20.9179 82.1005 21.2428H67.9358C68.0359 22.6926 68.5369 23.8299 69.4387 24.6548C70.3655 25.4797 71.4801 25.8921 72.7826 25.8921C73.7595 25.8921 74.5735 25.6796 75.2248 25.2547C75.9011 24.8047 76.4021 24.2299 76.7277 23.5299H81.6121C81.2614 24.7048 80.6728 25.7796 79.8462 26.7545C79.0447 27.7043 78.0428 28.4541 76.8404 29.0041C75.6632 29.554 74.323 29.8289 72.8202 29.8289ZM72.8577 14.2314C71.6805 14.2314 70.641 14.5688 69.7393 15.2437C68.8375 15.8936 68.2615 16.8935 68.0109 18.2433H77.2913C77.2162 17.0185 76.7653 16.0436 75.9387 15.3187C75.1121 14.5938 74.0851 14.2314 72.8577 14.2314Z" fill="white"/>
+                  <path d="M92.0487 29.8289C90.3956 29.8289 88.9428 29.5665 87.6904 29.0416C86.438 28.4917 85.4361 27.7418 84.6846 26.7919C83.9331 25.8421 83.4823 24.7422 83.332 23.4925H88.1789C88.3291 24.2173 88.7299 24.8423 89.3811 25.3672C90.0574 25.8671 90.9216 26.1171 91.9736 26.1171C93.0257 26.1171 93.7896 25.9046 94.2655 25.4797C94.7665 25.0547 95.017 24.5673 95.017 24.0174C95.017 23.2175 94.6663 22.68 93.965 22.4052C93.2636 22.1052 92.2867 21.8177 91.0343 21.5427C90.2328 21.3678 89.4187 21.1553 88.5922 20.9053C87.7655 20.6554 87.0015 20.3429 86.3002 19.968C85.6239 19.5681 85.0728 19.0682 84.647 18.4682C84.2212 17.8433 84.0083 17.081 84.0083 16.1811C84.0083 14.5314 84.6596 13.144 85.9621 12.0193C87.2896 10.8944 89.1431 10.332 91.5227 10.332C93.727 10.332 95.4803 10.8444 96.7828 11.8692C98.11 12.8941 98.8998 14.3063 99.1503 16.1061H94.6037C94.3282 14.7313 93.2886 14.0439 91.4852 14.0439C90.5834 14.0439 89.8821 14.2189 89.3811 14.5688C88.9052 14.9188 88.6672 15.3562 88.6672 15.8811C88.6672 16.431 89.0304 16.8685 89.7569 17.1934C90.4833 17.5184 91.4476 17.8184 92.6499 18.0932C93.9524 18.3932 95.1422 18.7307 96.2193 19.1056C97.3214 19.4556 98.1978 19.993 98.8491 20.7178C99.5004 21.4178 99.826 22.4301 99.826 23.7549C99.8514 24.9047 99.5511 25.9421 98.9241 26.8669C98.2982 27.7917 97.3966 28.5167 96.2193 29.0416C95.042 29.5665 93.6518 29.8289 92.0487 29.8289Z" fill="white"/>
+                  <path d="M109.917 29.3808C107.963 29.3808 106.398 28.9059 105.221 27.956C104.044 27.0061 103.455 25.3189 103.455 22.8943V14.7955H100.262V10.7837H103.455L104.018 5.79688H108.265V10.7837H113.299V14.7955H108.265V22.9318C108.265 23.8316 108.452 24.4566 108.828 24.8064C109.229 25.1314 109.904 25.2939 110.857 25.2939H113.186V29.3808H109.917Z" fill="white"/>
+                </svg>
+
+                <p class="mt-8 text-xs font-medium leading-relaxed tracking-label text-slate-400">
+                  HOME SERVICES<br>
+                  RICHMOND, VA<br>
+                  EST. 2025
+                </p>
+              </div>
+
+              <div class="md:col-span-8">
+                <p class="text-lg font-light leading-relaxed text-slate-400">
+                  One app for everyday home, business, and commercial services — cleaning,
+                  handyman, lawn care, and seasonal work — booked instantly with transparent
+                  pricing and delivered by nestease's own in-house crews rather than
+                  subcontractors.
+                </p>
+                <a href="https://nestease.com" target="_blank" rel="noopener noreferrer"
+                   class="mt-8 inline-flex items-center gap-2 text-xs font-semibold tracking-label text-white transition-colors duration-300 hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ink">
+                  NESTEASE.COM
+                  <span aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= CONTACT ============================= -->
+    <section id="contact" class="scroll-mt-24 border-t border-white/5 bg-ink-800">
+      <div class="mx-auto max-w-7xl px-6 py-24 sm:px-8 sm:py-32 lg:px-12 3xl:max-w-8xl">
+        <div class="grid grid-cols-1 gap-16 lg:grid-cols-12 lg:gap-20">
+
+          <div class="lg:col-span-5">
+            <p class="text-xs font-medium tracking-label text-gold">GET IN TOUCH</p>
+            <h2 class="mt-6 text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl sm:leading-tight lg:text-5xl lg:leading-tight">
+              Tell us what you are building.
+            </h2>
+            <p class="mt-6 max-w-md text-base font-light leading-relaxed text-slate-400">
+              Every inquiry is read by a partner, not filtered by an associate. If there is a
+              fit, we will tell you — and if there is not, we will tell you that too.
+            </p>
+            <dl class="mt-10 space-y-6 border-t border-white/10 pt-10">
+              <div>
+                <dt class="text-xs font-medium tracking-label text-slate-400">EMAIL</dt>
+                <dd class="mt-2">
+                  <a href="mailto:partners@hyperionventures.llc"
+                     class="text-base text-white transition-colors duration-300 hover:text-gold">
+                    partners@hyperionventures.llc
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-xs font-medium tracking-label text-slate-400">OFFICE</dt>
+                <dd class="mt-2 text-base font-light text-slate-400">Sunnyvale, California</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="lg:col-span-7">
+            <!--
+              ============================================================
+              FORM ENDPOINT — drop your provider's URL into `action` below.
+                Formspree : https://formspree.io/f/YOUR_FORM_ID
+                Formspark : https://submit-form.com/YOUR_FORM_ID
+              Both accept a plain POST; no other change is required.
+              ============================================================
+            -->
+            <form action="https://formspree.io/f/YOUR_FORM_ID"
+                  method="POST"
+                  class="rounded-sm border border-white/10 bg-ink p-6 sm:p-10">
+
+              <!-- Formspree: sets the notification subject line. Remove for Formspark. -->
+              <input type="hidden" name="_subject" value="New inquiry — hyperionventures.llc">
+
+              <!-- Spam honeypot: hidden from humans, filled by bots, discarded by the provider. -->
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+              <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+
+                <div>
+                  <label for="name" class="block text-xs font-medium tracking-label text-slate-400">
+                    NAME
+                  </label>
+                  <input type="text" id="name" name="name" required autocomplete="name"
+                         class="mt-3 block w-full rounded-sm border border-white/10 bg-ink-700 px-4 py-3 text-base text-white placeholder-slate-500 transition-colors duration-300 hover:border-white/20 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold"
+                         placeholder="Jane Okafor">
+                </div>
+
+                <div>
+                  <label for="email" class="block text-xs font-medium tracking-label text-slate-400">
+                    EMAIL
+                  </label>
+                  <input type="email" id="email" name="email" required autocomplete="email"
+                         class="mt-3 block w-full rounded-sm border border-white/10 bg-ink-700 px-4 py-3 text-base text-white placeholder-slate-500 transition-colors duration-300 hover:border-white/20 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold"
+                         placeholder="jane@company.com">
+                </div>
+
+                <div class="sm:col-span-2">
+                  <label for="organization" class="block text-xs font-medium tracking-label text-slate-400">
+                    ORGANIZATION
+                  </label>
+                  <input type="text" id="organization" name="organization" autocomplete="organization"
+                         class="mt-3 block w-full rounded-sm border border-white/10 bg-ink-700 px-4 py-3 text-base text-white placeholder-slate-500 transition-colors duration-300 hover:border-white/20 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold"
+                         placeholder="Company or fund">
+                </div>
+
+                <div class="sm:col-span-2">
+                  <label for="message" class="block text-xs font-medium tracking-label text-slate-400">
+                    MESSAGE
+                  </label>
+                  <textarea id="message" name="message" rows="6" required
+                            class="mt-3 block w-full resize-y rounded-sm border border-white/10 bg-ink-700 px-4 py-3 text-base leading-relaxed text-white placeholder-slate-500 transition-colors duration-300 hover:border-white/20 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold"
+                            placeholder="What are you building, and what stage are you at?"></textarea>
+                </div>
+
+              </div>
+
+              <div class="mt-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+                <p class="text-xs font-light leading-relaxed text-slate-400 sm:max-w-xs">
+                  Submissions are held in confidence and are never shared outside the firm.
+                </p>
+                <button type="submit"
+                        class="inline-flex w-full items-center justify-center rounded-sm bg-gold px-8 py-4 text-xs font-semibold tracking-label text-ink transition-colors duration-300 hover:bg-gold-soft focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ink sm:w-auto">
+                  SEND INQUIRY
+                </button>
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="border-t border-white/5">
+    <div class="mx-auto max-w-7xl px-6 py-14 sm:px-8 lg:px-12 3xl:max-w-8xl">
+
+      <div class="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+        <p class="text-xs font-semibold tracking-brand text-white">HYPERION VENTURES</p>
+        <p class="text-sm font-light text-slate-400">
+          &copy; 2026 Hyperion Ventures LLC. All rights reserved.
+        </p>
+      </div>
+
+      <p class="mt-10 max-w-4xl border-t border-white/5 pt-10 text-xs font-light leading-relaxed text-slate-400">
+        This website is for informational purposes only and does not constitute an offer to
+        sell or a solicitation of an offer to buy any security, nor does it constitute
+        investment, legal, or tax advice. Any such offer is made solely to qualified
+        investors by means of definitive offering documents. Past performance is not
+        indicative of future results, and all investments involve risk, including the
+        possible loss of principal.
+      </p>
+
+    </div>
+  </footer>
+
+</body>
+</html>
